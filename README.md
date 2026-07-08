@@ -1,2 +1,0 @@
-# shivclinic
-medical clinic website
